@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Syne Mono', monospace;
+  background: #fff;
+  color: #222;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.admin-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: #666;
+}
+
+.input {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.2rem;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  background: #f5f5f5;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.btn {
+  padding: 16px 32px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: 'Syne Mono', monospace;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.2s;
+  width: 100%;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: #000;
+  color: #fff;
+}
+
+.btn-primary:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: #ddd;
+  color: #000;
+}
+
+.btn-success {
+  background: #000;
+  color: #fff;
+}
+
+.vote-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.vote-btn {
+  padding: 20px 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  font-family: 'Syne Mono', monospace;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #eee;
+  color: #000;
+  transition: all 0.15s;
+}
+
+.vote-btn:hover:not(:disabled) {
+  border-color: #000;
+  background: #ddd;
+}
+
+.vote-btn.selected {
+  border-color: #000;
+  background: #000;
+  color: #fff;
+}
+
+.vote-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.player-list {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.player-list li {
+  padding: 12px;
+  margin: 6px 0;
+  background: #f5f5f5;
+  border-radius: 8px;
+  font-size: 1.2rem;
+}
+
+.result-card {
+  background: #f5f5f5;
+  border-radius: 16px;
+  padding: 30px;
+  margin: 20px 0;
+}
+
+.winner-name {
+  font-size: 3rem;
+  color: #000;
+  font-weight: 800;
+  margin: 16px 0;
+}
+
+.spared-name {
+  font-size: 1.8rem;
+  color: #777;
+  margin: 16px 0;
+}
+
+.comment {
+  background: #fff;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin: 8px 0;
+  font-style: italic;
+  text-align: left;
+}
+
+.status {
+  font-size: 1.2rem;
+  color: #888;
+  margin: 20px 0;
+}
+
+.error {
+  color: #000;
+  background: #ddd;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.round-info {
+  font-size: 1.8rem;
+  color: #000;
+  margin: 20px 0;
+}
+
+.vote-count {
+  font-size: 1.4rem;
+  color: #666;
+  margin: 16px 0;
+}
+
+textarea.input {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.final-results {
+  margin-top: 30px;
+}
+
+.final-results h3 {
+  margin: 16px 0 8px;
+}
+
+.history-item {
+  padding: 12px;
+  margin: 6px 0;
+  background: #f5f5f5;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
